@@ -20,34 +20,34 @@ A comprehensive Python script for looking up Apple operating system versions and
 - **Mac OS X/macOS**: 10.0 Cheetah through macOS 26 Tahoe
 - **Codenames**: Includes both public names and internal codenames (wine names, California locations, etc.)
 
-### iOS (2007-2025)
+### iOS (2007-2026)
 - **iPhone OS 1-3**: Early iPhone operating systems
 - **iOS 4-18**: Modern iOS versions
 - **iOS 26**: New year-based versioning (2025)
 - **Codenames**: Ski resort themed internal names (Alpine, Big Bear, Kirkwood, etc.)
 
-### iPadOS (2019-2025)
+### iPadOS (2019-2026)
 - **iPadOS 13-18**: iPad-specific operating system
 - **iPadOS 26**: Year-based version (2025)
 - **Codenames**: Shares codenames with iOS
 
-### watchOS (2015-2025)
+### watchOS (2015-2026)
 - **watchOS 1-11**: Apple Watch operating systems
 - **watchOS 26**: Year-based version (2025)
 - **Codenames**: Beach-themed names (Maui, Lanikai, Santorini, etc.)
 
-### tvOS (2007-2025)
+### tvOS (2007-2026)
 - **Apple TV 1st Gen**: Mac OS X-based software (1.0-3.0)
 - **Apple TV iOS**: iOS-based versions (4.0-7.0)
 - **Modern tvOS**: tvOS 9-18 and tvOS 26
 - **Codenames**: Star Wars themes early on, then varied themes
 
-### visionOS (2023-2025)
+### visionOS (2023-2026)
 - **visionOS 1-2**: Apple Vision Pro operating system
 - **visionOS 26**: Year-based version (2025)
 - **Codenames**: Space/exploration themed (Borealis, Constellation, Discovery)
 
-### audioOS (2018-2025)
+### audioOS (2018-2026)
 - **audioOS 12-18**: HomePod operating system
 - **audioOS 26**: Year-based version (2025)
 - **Codenames**: Shares naming with other platforms
@@ -140,12 +140,14 @@ This copyleft license ensures that any modifications or improvements to this too
 
 ## Changelog
 
+### v1.1.0
+- Major refactor for performance and maintainability.
+- Added dynamic year ranges and data for 2026.
+
 ### v1.0.0
-- Initial release with complete Apple OS history (1984-2025)
-- All internal codenames included
-- Interactive menu system
-- Platform-specific browsing
-- Support for Apple's new year-based versioning system
+- Initial release.
+
+For a detailed history of changes, please see the [CHANGELOG.md](CHANGELOG.md) file.
 
 ---
 
