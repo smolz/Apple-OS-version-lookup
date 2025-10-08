@@ -1,154 +1,171 @@
 #!/usr/bin/env python3
 
+# Central data store for all OS versions
+OS_DATA = {
+    "macOS": {
+        "start_year": 1984,
+        "versions": {
+            1984: {"version": "System 1.0", "codename": "System Software"},
+            1985: {"version": "System 2.0", "codename": "System Software"},
+            1986: {"version": "System 3.0", "codename": "System Software"},
+            1987: {"version": "System 4.0", "codename": "System Software"},
+            1988: {"version": "System 6.0", "codename": "System Software"},
+            1991: {"version": "System 7.0", "codename": "Blue / Big Bang"},
+            1994: {"version": "System 7.5", "codename": "Mozart / Capone"},
+            1997: {"version": "Mac OS 8", "codename": "Tempo"},
+            1998: {"version": "Mac OS 8.5", "codename": "Allegro"},
+            1999: {"version": "Mac OS 9", "codename": "Sonata"},
+            2000: {"version": "Mac OS 9.0.4", "codename": "Fortissimo"},
+            2001: {"version": "10.0", "codename": "Cheetah"},
+            2002: {"version": "10.1", "codename": "Puma"},
+            2003: {"version": "10.2", "codename": "Jaguar"},
+            2004: {"version": "10.3", "codename": "Panther (Pinot)"},
+            2005: {"version": "10.4", "codename": "Tiger (Merlot)"},
+            2007: {"version": "10.5", "codename": "Leopard (Chablis)"},
+            2009: {"version": "10.6", "codename": "Snow Leopard (Moscone)"},
+            2011: {"version": "10.7", "codename": "Lion (Barolo)"},
+            2012: {"version": "10.8", "codename": "Mountain Lion (Zinfandel)"},
+            2013: {"version": "10.9", "codename": "Mavericks (Cabernet)"},
+            2014: {"version": "10.10", "codename": "Yosemite (Syrah)"},
+            2015: {"version": "10.11", "codename": "El Capitan (Gala)"},
+            2016: {"version": "10.12", "codename": "Sierra (Fuji)"},
+            2017: {"version": "10.13", "codename": "High Sierra (Lobo)"},
+            2018: {"version": "10.14", "codename": "Mojave (Liberty)"},
+            2019: {"version": "10.15", "codename": "Catalina (Jazz)"},
+            2020: {"version": "11", "codename": "Big Sur (GoldenGate)"},
+            2021: {"version": "12", "codename": "Monterey (Star)"},
+            2022: {"version": "13", "codename": "Ventura (Rome)"},
+            2023: {"version": "14", "codename": "Sonoma (Sunburst)"},
+            2024: {"version": "15", "codename": "Sequoia (Glow)"},
+            2025: {"version": "26", "codename": "Tahoe (Cheer)"},
+            2026: {"version": "27", "codename": "Everest (Summit)"}, # Example new entry
+        }
+    },
+    "iOS": {
+        "start_year": 2007,
+        "versions": {
+            2007: {"version": "1.0", "codename": "iPhone OS 1 (Alpine)"},
+            2008: {"version": "2.0", "codename": "iPhone OS 2 (Big Bear)"},
+            2009: {"version": "3.0", "codename": "iPhone OS 3 (Kirkwood)"},
+            2010: {"version": "4.0", "codename": "iOS 4 (Apex)"},
+            2011: {"version": "5.0", "codename": "iOS 5 (Telluride)"},
+            2012: {"version": "6.0", "codename": "iOS 6 (Sundance)"},
+            2013: {"version": "7.0", "codename": "iOS 7 (Innsbruck)"},
+            2014: {"version": "8.0", "codename": "iOS 8 (Okemo)"},
+            2015: {"version": "9.0", "codename": "iOS 9 (Monarch)"},
+            2016: {"version": "10.0", "codename": "iOS 10 (Whitetail)"},
+            2017: {"version": "11.0", "codename": "iOS 11 (Tigris)"},
+            2018: {"version": "12.0", "codename": "iOS 12 (Peace)"},
+            2019: {"version": "13.0", "codename": "iOS 13 (Yukon)"},
+            2020: {"version": "14.0", "codename": "iOS 14 (Azul)"},
+            2021: {"version": "15.0", "codename": "iOS 15 (Sky)"},
+            2022: {"version": "16.0", "codename": "iOS 16 (Sydney)"},
+            2023: {"version": "17.0", "codename": "iOS 17 (Dawn)"},
+            2024: {"version": "18.0", "codename": "iOS 18 (Crystal)"},
+            2025: {"version": "26", "codename": "iOS 26 (Luck)"},
+        }
+    },
+    "iPadOS": {
+        "start_year": 2019,
+        "versions": {
+            2019: {"version": "13.0", "codename": "iPadOS 13 (Yukon)"},
+            2020: {"version": "14.0", "codename": "iPadOS 14 (Azul)"},
+            2021: {"version": "15.0", "codename": "iPadOS 15 (Sky)"},
+            2022: {"version": "16.0", "codename": "iPadOS 16 (Sydney)"},
+            2023: {"version": "17.0", "codename": "iPadOS 17 (Dawn)"},
+            2024: {"version": "18.0", "codename": "iPadOS 18 (Crystal)"},
+            2025: {"version": "26", "codename": "iPadOS 26 (Luck)"},
+        }
+    },
+    "watchOS": {
+        "start_year": 2015,
+        "versions": {
+            2015: {"version": "1.0", "codename": "watchOS 1 (PeacockSummer)"},
+            2016: {"version": "2.0", "codename": "watchOS 2 (Fenway)"},
+            2017: {"version": "3.0", "codename": "watchOS 3 (Kauai)"},
+            2018: {"version": "4.0", "codename": "watchOS 4 (Maui)"},
+            2019: {"version": "5.0", "codename": "watchOS 5 (Lanikai)"},
+            2020: {"version": "6.0", "codename": "watchOS 6 (Kiholo)"},
+            2021: {"version": "7.0", "codename": "watchOS 7 (Kaiwa)"},
+            2022: {"version": "8.0", "codename": "watchOS 8 (Huntington)"},
+            2023: {"version": "9.0", "codename": "watchOS 9 (Laguna)"},
+            2024: {"version": "10.0/11.0", "codename": "watchOS 10 (Palawan) / watchOS 11 (Santorini)"},
+            2025: {"version": "26", "codename": "watchOS 26"},
+        }
+    },
+    "tvOS": {
+        "start_year": 2007,
+        "versions": {
+            2007: {"version": "1.0", "codename": "Apple TV 1st Gen Software 1.0 (Lobot)"},
+            2008: {"version": "2.0", "codename": "Apple TV 1st Gen Software 2.0 (Lobot)"},
+            2009: {"version": "3.0", "codename": "Apple TV 1st Gen Software 3.0 (Lando)"},
+            2010: {"version": "4.0", "codename": "Apple TV iOS 4.0 (Mojave)"},
+            2012: {"version": "5.0", "codename": "Apple TV iOS 5.0 (Hoodoo)"},
+            2013: {"version": "6.0", "codename": "Apple TV iOS 6.0 (Innsbruck)"},
+            2014: {"version": "7.0", "codename": "Apple TV iOS 7.0 (Okemo)"},
+            2015: {"version": "9.0", "codename": "tvOS 9 (MonarchTide)"},
+            2016: {"version": "10.0", "codename": "tvOS 10 (Union)"},
+            2017: {"version": "11.0", "codename": "tvOS 11 (Topaz)"},
+            2018: {"version": "12.0", "codename": "tvOS 12 (Hope)"},
+            2019: {"version": "13.0", "codename": "tvOS 13 (Yager)"},
+            2020: {"version": "14.0", "codename": "tvOS 14 (Archer)"},
+            2021: {"version": "15.0", "codename": "tvOS 15 (Satellite)"},
+            2022: {"version": "16.0", "codename": "tvOS 16 (Paris)"},
+            2023: {"version": "17.0", "codename": "tvOS 17 (Starlight)"},
+            2024: {"version": "18.0", "codename": "tvOS 18 (Sapphire)"},
+            2025: {"version": "26", "codename": "tvOS 26 (Lotus)"},
+        }
+    },
+    "visionOS": {
+        "start_year": 2023,
+        "versions": {
+            2023: {"version": "1.0", "codename": "visionOS 1 (Borealis/Oak)"},
+            2024: {"version": "2.0", "codename": "visionOS 2 (Constellation)"},
+            2025: {"version": "26", "codename": "visionOS 26 (Discovery)"},
+        }
+    },
+    "audioOS": {
+        "start_year": 2018,
+        "versions": {
+            2018: {"version": "12.0", "codename": "audioOS 12 (Peace)"},
+            2019: {"version": "13.0", "codename": "audioOS 13 (Yukon)"},
+            2020: {"version": "14.0", "codename": "audioOS 14 (Archer)"},
+            2021: {"version": "15.0", "codename": "audioOS 15 (Satellite)"},
+            2022: {"version": "16.0", "codename": "audioOS 16 (Paris)"},
+            2023: {"version": "17.0", "codename": "audioOS 17"},
+            2024: {"version": "18.0", "codename": "audioOS 18"},
+            2025: {"version": "26", "codename": "audioOS 26"},
+        }
+    }
+}
+
+# Dynamically determine the year range from the data
+MIN_YEAR = min(data['start_year'] for data in OS_DATA.values())
+MAX_YEAR = max(max(data['versions'].keys()) for data in OS_DATA.values() if data['versions'])
+
+
 def get_os_versions(year):
     """
     Returns all Apple operating system versions released in the given year.
     """
-    # Dictionary mapping years to OS versions with their internal codenames
-    macos_versions = {
-        1984: {"version": "System 1.0", "codename": "System Software"},
-        1985: {"version": "System 2.0", "codename": "System Software"},
-        1986: {"version": "System 3.0", "codename": "System Software"},
-        1987: {"version": "System 4.0", "codename": "System Software"},
-        1988: {"version": "System 6.0", "codename": "System Software"},
-        1991: {"version": "System 7.0", "codename": "Blue / Big Bang"},
-        1994: {"version": "System 7.5", "codename": "Mozart / Capone"},
-        1997: {"version": "Mac OS 8", "codename": "Tempo"},
-        1998: {"version": "Mac OS 8.5", "codename": "Allegro"},
-        1999: {"version": "Mac OS 9", "codename": "Sonata"},
-        2000: {"version": "Mac OS 9.0.4", "codename": "Fortissimo"},
-        2001: {"version": "10.0", "codename": "Cheetah"},
-        2002: {"version": "10.1", "codename": "Puma"},
-        2003: {"version": "10.2", "codename": "Jaguar"},
-        2004: {"version": "10.3", "codename": "Panther (Pinot)"},
-        2005: {"version": "10.4", "codename": "Tiger (Merlot)"},
-        2007: {"version": "10.5", "codename": "Leopard (Chablis)"},
-        2009: {"version": "10.6", "codename": "Snow Leopard (Moscone)"},
-        2011: {"version": "10.7", "codename": "Lion (Barolo)"},
-        2012: {"version": "10.8", "codename": "Mountain Lion (Zinfandel)"},
-        2013: {"version": "10.9", "codename": "Mavericks (Cabernet)"},
-        2014: {"version": "10.10", "codename": "Yosemite (Syrah)"},
-        2015: {"version": "10.11", "codename": "El Capitan (Gala)"},
-        2016: {"version": "10.12", "codename": "Sierra (Fuji)"},
-        2017: {"version": "10.13", "codename": "High Sierra (Lobo)"},
-        2018: {"version": "10.14", "codename": "Mojave (Liberty)"},
-        2019: {"version": "10.15", "codename": "Catalina (Jazz)"},
-        2020: {"version": "11", "codename": "Big Sur (GoldenGate)"},
-        2021: {"version": "12", "codename": "Monterey (Star)"},
-        2022: {"version": "13", "codename": "Ventura (Rome)"},
-        2023: {"version": "14", "codename": "Sonoma (Sunburst)"},
-        2024: {"version": "15", "codename": "Sequoia (Glow)"},
-        2025: {"version": "26", "codename": "Tahoe (Cheer)"},
-    }
-    
-    ios_versions = {
-        2007: {"version": "1.0", "codename": "iPhone OS 1 (Alpine)"},
-        2008: {"version": "2.0", "codename": "iPhone OS 2 (Big Bear)"},
-        2009: {"version": "3.0", "codename": "iPhone OS 3 (Kirkwood)"},
-        2010: {"version": "4.0", "codename": "iOS 4 (Apex)"},
-        2011: {"version": "5.0", "codename": "iOS 5 (Telluride)"},
-        2012: {"version": "6.0", "codename": "iOS 6 (Sundance)"},
-        2013: {"version": "7.0", "codename": "iOS 7 (Innsbruck)"},
-        2014: {"version": "8.0", "codename": "iOS 8 (Okemo)"},
-        2015: {"version": "9.0", "codename": "iOS 9 (Monarch)"},
-        2016: {"version": "10.0", "codename": "iOS 10 (Whitetail)"},
-        2017: {"version": "11.0", "codename": "iOS 11 (Tigris)"},
-        2018: {"version": "12.0", "codename": "iOS 12 (Peace)"},
-        2019: {"version": "13.0", "codename": "iOS 13 (Yukon)"},
-        2020: {"version": "14.0", "codename": "iOS 14 (Azul)"},
-        2021: {"version": "15.0", "codename": "iOS 15 (Sky)"},
-        2022: {"version": "16.0", "codename": "iOS 16 (Sydney)"},
-        2023: {"version": "17.0", "codename": "iOS 17 (Dawn)"},
-        2024: {"version": "18.0", "codename": "iOS 18 (Crystal)"},
-        2025: {"version": "26", "codename": "iOS 26 (Luck)"},
-    }
-    
-    ipados_versions = {
-        2019: {"version": "13.0", "codename": "iPadOS 13 (Yukon)"},
-        2020: {"version": "14.0", "codename": "iPadOS 14 (Azul)"},
-        2021: {"version": "15.0", "codename": "iPadOS 15 (Sky)"},
-        2022: {"version": "16.0", "codename": "iPadOS 16 (Sydney)"},
-        2023: {"version": "17.0", "codename": "iPadOS 17 (Dawn)"},
-        2024: {"version": "18.0", "codename": "iPadOS 18 (Crystal)"},
-        2025: {"version": "26", "codename": "iPadOS 26 (Luck)"},
-    }
-    
-    watchos_versions = {
-        2015: {"version": "1.0", "codename": "watchOS 1 (PeacockSummer)"},
-        2016: {"version": "2.0", "codename": "watchOS 2 (Fenway)"},
-        2017: {"version": "3.0", "codename": "watchOS 3 (Kauai)"},
-        2018: {"version": "4.0", "codename": "watchOS 4 (Maui)"},
-        2019: {"version": "5.0", "codename": "watchOS 5 (Lanikai)"},
-        2020: {"version": "6.0", "codename": "watchOS 6 (Kiholo)"},
-        2021: {"version": "7.0", "codename": "watchOS 7 (Kaiwa)"},
-        2022: {"version": "8.0", "codename": "watchOS 8 (Huntington)"},
-        2023: {"version": "9.0", "codename": "watchOS 9 (Laguna)"},
-        2024: {"version": "10.0/11.0", "codename": "watchOS 10 (Palawan) / watchOS 11 (Santorini)"},
-        2025: {"version": "26", "codename": "watchOS 26"},
-    }
-    
-    tvos_versions = {
-        2007: {"version": "1.0", "codename": "Apple TV 1st Gen Software 1.0 (Lobot)"},
-        2008: {"version": "2.0", "codename": "Apple TV 1st Gen Software 2.0 (Lobot)"},
-        2009: {"version": "3.0", "codename": "Apple TV 1st Gen Software 3.0 (Lando)"},
-        2010: {"version": "4.0", "codename": "Apple TV iOS 4.0 (Mojave)"},
-        2012: {"version": "5.0", "codename": "Apple TV iOS 5.0 (Hoodoo)"},
-        2013: {"version": "6.0", "codename": "Apple TV iOS 6.0 (Innsbruck)"},
-        2014: {"version": "7.0", "codename": "Apple TV iOS 7.0 (Okemo)"},
-        2015: {"version": "9.0", "codename": "tvOS 9 (MonarchTide)"},
-        2016: {"version": "10.0", "codename": "tvOS 10 (Union)"},
-        2017: {"version": "11.0", "codename": "tvOS 11 (Topaz)"},
-        2018: {"version": "12.0", "codename": "tvOS 12 (Hope)"},
-        2019: {"version": "13.0", "codename": "tvOS 13 (Yager)"},
-        2020: {"version": "14.0", "codename": "tvOS 14 (Archer)"},
-        2021: {"version": "15.0", "codename": "tvOS 15 (Satellite)"},
-        2022: {"version": "16.0", "codename": "tvOS 16 (Paris)"},
-        2023: {"version": "17.0", "codename": "tvOS 17 (Starlight)"},
-        2024: {"version": "18.0", "codename": "tvOS 18 (Sapphire)"},
-        2025: {"version": "26", "codename": "tvOS 26 (Lotus)"},
-    }
-    
-    visionos_versions = {
-        2023: {"version": "1.0", "codename": "visionOS 1 (Borealis/Oak)"},
-        2024: {"version": "2.0", "codename": "visionOS 2 (Constellation)"},
-        2025: {"version": "26", "codename": "visionOS 26 (Discovery)"},
-    }
-    
-    audioos_versions = {
-        2018: {"version": "12.0", "codename": "audioOS 12 (Peace)"},
-        2019: {"version": "13.0", "codename": "audioOS 13 (Yukon)"},
-        2020: {"version": "14.0", "codename": "audioOS 14 (Archer)"},
-        2021: {"version": "15.0", "codename": "audioOS 15 (Satellite)"},
-        2022: {"version": "16.0", "codename": "audioOS 16 (Paris)"},
-        2023: {"version": "17.0", "codename": "audioOS 17"},
-        2024: {"version": "18.0", "codename": "audioOS 18"},
-        2025: {"version": "26", "codename": "audioOS 26"},
-    }
-    
-    result = {
-        "macOS": macos_versions.get(year, {"version": "N/A", "codename": "No version released this year"}),
-        "iOS": ios_versions.get(year, {"version": "N/A", "codename": "No version released this year"}),
-        "iPadOS": ipados_versions.get(year, {"version": "N/A", "codename": "Not released yet" if year < 2019 else "No version released this year"}),
-        "watchOS": watchos_versions.get(year, {"version": "N/A", "codename": "Not released yet" if year < 2015 else "No version released this year"}),
-        "tvOS": tvos_versions.get(year, {"version": "N/A", "codename": "Not released yet" if year < 2007 else "No version released this year"}),
-        "visionOS": visionos_versions.get(year, {"version": "N/A", "codename": "Not released yet" if year < 2023 else "No version released this year"}),
-        "audioOS": audioos_versions.get(year, {"version": "N/A", "codename": "Not released yet" if year < 2018 else "No version released this year"}),
-    }
-    
+    result = {}
+    for os_name, data in OS_DATA.items():
+        default_message = "Not released yet" if year < data["start_year"] else "No version released this year"
+        result[os_name] = data["versions"].get(year, {"version": "N/A", "codename": default_message})
     return result
 
 def display_all_releases():
     """
     Displays all releases of all Apple operating systems chronologically.
     """
-    print("\nAll Apple Operating System Releases (1984-2025):")
+    print(f"\nAll Apple Operating System Releases ({MIN_YEAR}-{MAX_YEAR}):")
     print("=" * 70)
     
     # Years to check
-    years = range(1984, 2026)
+    years = range(MIN_YEAR, MAX_YEAR + 1)
     
     # OS names for consistent ordering
-    os_names = ["macOS", "iOS", "iPadOS", "watchOS", "tvOS", "visionOS", "audioOS"]
+    os_names = list(OS_DATA.keys())
     
     # Track the last displayed content for each OS to avoid repetition
     last_displayed = {os_name: {"version": "", "codename": ""} for os_name in os_names}
@@ -177,43 +194,21 @@ def display_all_releases():
                 if (version_info["version"] != "N/A" and 
                     (version_info["version"] != last_displayed[os_name]["version"] or 
                      version_info["codename"] != last_displayed[os_name]["codename"])):
-                    print(f"{os_name:8} Version {version_info['version']:6} - {version_info['codename']}")
+                    print(f"{os_name:<8} Version {version_info['version']:<15} - {version_info['codename']}")
                     last_displayed[os_name] = version_info.copy()  # Make a copy to avoid reference issues
 
 def display_platform_releases(platform):
     """
     Displays all releases for a specific platform chronologically.
     """
-    platform_names = {
-        "macOS": "macOS",
-        "iOS": "iOS", 
-        "iPadOS": "iPadOS",
-        "watchOS": "watchOS",
-        "tvOS": "tvOS",
-        "visionOS": "visionOS",
-        "audioOS": "audioOS"
-    }
-    
-    print(f"\nAll {platform_names[platform]} Releases:")
+    print(f"\nAll {platform} Releases:")
     print("=" * 70)
     
-    # Years to check
-    years = range(1984, 2026)
-    
-    # Track the last displayed version to avoid repetition
-    last_version = {"version": "", "codename": ""}
-    
-    # Display releases by year for this platform
-    for year in years:
-        os_versions = get_os_versions(year)
-        version_info = os_versions[platform]
-        
-        # Only display if it's a real release (not N/A) and different from the last displayed
-        if (version_info["version"] != "N/A" and 
-            (version_info["version"] != last_version["version"] or 
-             version_info["codename"] != last_version["codename"])):
-            print(f"{year}: Version {version_info['version']:6} - {version_info['codename']}")
-            last_version = version_info.copy()
+    platform_data = OS_DATA[platform]["versions"]
+    # Iterate through the sorted years for the selected platform
+    for year in sorted(platform_data.keys()):
+        version_info = platform_data[year]
+        print(f"{year}: Version {version_info['version']:<15} - {version_info['codename']}")
 
 def platform_menu():
     """
@@ -269,11 +264,11 @@ def platform_menu():
                         display_platform_releases(selected_platform)
                     
                     elif sub_choice == '2':
-                        year_input = input("\nEnter a year (1984-2025): ")
+                        year_input = input(f"\nEnter a year ({MIN_YEAR}-{MAX_YEAR}): ")
                         year = int(year_input)
                         
-                        if year < 1984 or year > 2025:
-                            print("Please enter a year between 1984 and 2025.")
+                        if not (MIN_YEAR <= year <= MAX_YEAR):
+                            print(f"Please enter a year between {MIN_YEAR} and {MAX_YEAR}.")
                             continue
                             
                         os_versions = get_os_versions(year)
@@ -281,7 +276,7 @@ def platform_menu():
                         
                         print(f"\n{selected_platform} in {year}:")
                         print("-" * 50)
-                        print(f"Version {version_info['version']:6} - {version_info['codename']}")
+                        print(f"Version {version_info['version']:<15} - {version_info['codename']}")
                     
                     else:
                         print("Invalid choice. Please try again.")
@@ -312,25 +307,19 @@ def main():
                 break
             
             elif choice == '1':
-                year_input = input("\nEnter a year (1984-2025): ")
+                year_input = input(f"\nEnter a year ({MIN_YEAR}-{MAX_YEAR}): ")
                 year = int(year_input)
                 
-                if year < 1984 or year > 2025:
-                    print("Please enter a year between 1984 and 2025.")
+                if not (MIN_YEAR <= year <= MAX_YEAR):
+                    print(f"Please enter a year between {MIN_YEAR} and {MAX_YEAR}.")
                     continue
                     
                 os_versions = get_os_versions(year)
                 
                 print(f"\nOS versions released in {year}:")
                 print("-" * 80)
-                
-                print(f"macOS:    Version {os_versions['macOS']['version']:6} - {os_versions['macOS']['codename']}")
-                print(f"iOS:      Version {os_versions['iOS']['version']:6} - {os_versions['iOS']['codename']}")
-                print(f"iPadOS:   Version {os_versions['iPadOS']['version']:6} - {os_versions['iPadOS']['codename']}")
-                print(f"watchOS:  Version {os_versions['watchOS']['version']:6} - {os_versions['watchOS']['codename']}")
-                print(f"tvOS:     Version {os_versions['tvOS']['version']:6} - {os_versions['tvOS']['codename']}")
-                print(f"visionOS: Version {os_versions['visionOS']['version']:6} - {os_versions['visionOS']['codename']}")
-                print(f"audioOS:  Version {os_versions['audioOS']['version']:6} - {os_versions['audioOS']['codename']}")
+                for os_name, version_info in os_versions.items():
+                    print(f"{os_name:<8} Version {version_info['version']:<15} - {version_info['codename']}")
             
             elif choice == '2':
                 display_all_releases()

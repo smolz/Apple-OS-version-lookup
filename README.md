@@ -1,10 +1,10 @@
 # Apple OS Version Lookup Tool
 
-A comprehensive Python script for looking up Apple operating system versions and their internal codenames from 1984 to 2025.
+A comprehensive Python script for looking up Apple operating system versions and their internal codenames from 1984 to 2026.
 
 ## Features
 
-- **Complete Apple OS History**: From System 1.0 (1984) to the latest 2025 releases
+- **Complete Apple OS History**: From System 1.0 (1984) to the latest 2026 releases
 - **Internal Codenames**: Includes Apple's secret development codenames for all platforms
 - **All Apple Platforms**: macOS, iOS, iPadOS, watchOS, tvOS, visionOS, and audioOS
 - **Multiple Search Options**: 
@@ -15,7 +15,7 @@ A comprehensive Python script for looking up Apple operating system versions and
 
 ## Supported Operating Systems
 
-### macOS (1984-2025)
+### macOS (1984-2026)
 - **Classic Mac OS**: System 1.0 through Mac OS 9.0.4
 - **Mac OS X/macOS**: 10.0 Cheetah through macOS 26 Tahoe
 - **Codenames**: Includes both public names and internal codenames (wine names, California locations, etc.)
@@ -61,7 +61,7 @@ A comprehensive Python script for looking up Apple operating system versions and
 ### Running the Script
 
 ```bash
-python apple_os_lookup.py
+python apple_os_lookup_all.py
 ```
 
 ### Menu Options
