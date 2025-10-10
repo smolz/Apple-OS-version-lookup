@@ -6,7 +6,9 @@ A comprehensive Python script for looking up Apple operating system versions and
 
 - **Complete Apple OS History**: From System 1.0 (1984) to the latest 2026 releases
 - **Internal Codenames**: Includes Apple's secret development codenames for all platforms
-- **All Apple Platforms**: macOS, iOS, iPadOS, watchOS, tvOS, visionOS, and audioOS
+- **All Apple Platforms**: Classic Mac OS, macOS, iOS, iPadOS, watchOS, tvOS, visionOS, and audioOS
+- **Multiple Releases Per Year**: Support for years with multiple OS releases (e.g., Mac OS X Developer Previews)
+- **Platform History Split**: Classic Mac OS (1984-2001) and modern macOS (1999-present) tracked separately
 - **Multiple Search Options**: 
   - Look up all OS versions by year
   - Display complete chronological history
@@ -15,10 +17,17 @@ A comprehensive Python script for looking up Apple operating system versions and
 
 ## Supported Operating Systems
 
-### macOS (1984-2026)
-- **Classic Mac OS**: System 1.0 through Mac OS 9.0.4
-- **Mac OS X/macOS**: 10.0 Cheetah through macOS 26 Tahoe
-- **Codenames**: Includes both public names and internal codenames (wine names, California locations, etc.)
+### Classic Mac OS (1984-2001)
+- **System Software**: System 1.0 through System 7.5
+- **Mac OS 8-9**: Mac OS 8, 8.5, 9, 9.0.4, and 9.2.2 (final release)
+- **Codenames**: Blue, Mozart, Tempo, Sonata, Limelight, and more
+
+### macOS (1999-2026)
+- **Developer Previews**: Mac OS X Dev Preview 1-4 and Public Beta (1999-2000)
+- **Mac OS X 10.0-10.15**: Cheetah through Catalina
+- **macOS 11-15**: Big Sur through Sequoia
+- **macOS 26-27**: Year-based versioning (Tahoe, future releases)
+- **Codenames**: Includes both public names (California locations) and internal codenames (wine names, apple varieties)
 
 ### iOS (2007-2026)
 - **iPhone OS 1-3**: Early iPhone operating systems
@@ -26,30 +35,31 @@ A comprehensive Python script for looking up Apple operating system versions and
 - **iOS 26**: New year-based versioning (2025)
 - **Codenames**: Ski resort themed internal names (Alpine, Big Bear, Kirkwood, etc.)
 
-### iPadOS (2019-2026)
-- **iPadOS 13-18**: iPad-specific operating system
-- **iPadOS 26**: Year-based version (2025)
+### iPadOS (2010-2026)
+- **iPad with iOS**: iPhone OS 3.2 through iOS 12 (2010-2018)
+- **iPadOS 13-18**: iPad-specific operating system (2019-2024)
+- **iPadOS 26-27**: Year-based versioning (2025-2026)
 - **Codenames**: Shares codenames with iOS
 
 ### watchOS (2015-2026)
 - **watchOS 1-11**: Apple Watch operating systems
-- **watchOS 26**: Year-based version (2025)
-- **Codenames**: Beach-themed names (Maui, Lanikai, Santorini, etc.)
+- **watchOS 26-27**: Year-based versioning (2025-2026)
+- **Codenames**: Beach-themed names (Maui, Lanikai, Santorini, Orchid, etc.)
 
 ### tvOS (2007-2026)
 - **Apple TV 1st Gen**: Mac OS X-based software (1.0-3.0)
 - **Apple TV iOS**: iOS-based versions (4.0-7.0)
-- **Modern tvOS**: tvOS 9-18 and tvOS 26
+- **Modern tvOS**: tvOS 9-18 and tvOS 26-27
 - **Codenames**: Star Wars themes early on, then varied themes
 
 ### visionOS (2023-2026)
 - **visionOS 1-2**: Apple Vision Pro operating system
-- **visionOS 26**: Year-based version (2025)
-- **Codenames**: Space/exploration themed (Borealis, Constellation, Discovery)
+- **visionOS 26-27**: Year-based versioning (2025-2026)
+- **Codenames**: Space/exploration themed (Borealis, Constellation, Discovery, Eclipse)
 
 ### audioOS (2018-2026)
 - **audioOS 12-18**: HomePod operating system
-- **audioOS 26**: Year-based version (2025)
+- **audioOS 26-27**: Year-based versioning (2025-2026)
 - **Codenames**: Shares naming with other platforms
 
 ## Installation & Usage
@@ -138,16 +148,9 @@ This project is licensed under the GNU Affero General Public License v3.0 (AGPL-
 
 This copyleft license ensures that any modifications or improvements to this tool remain open source and benefit the entire community, even when used in web services or SaaS applications.
 
-## Changelog
+## Version History
 
-### v1.1.0
-- Major refactor for performance and maintainability.
-- Added dynamic year ranges and data for 2026.
-
-### v1.0.0
-- Initial release.
-
-For a detailed history of changes, please see the [CHANGELOG.md](CHANGELOG.md) file.
+For a detailed history of all changes, updates, and releases, please see the [CHANGELOG.md](CHANGELOG.md) file.
 
 ---
 

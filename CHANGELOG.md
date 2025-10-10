@@ -5,6 +5,37 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.0.0] - 2025-10-10
+### Added
+- **Multiple releases per year support**: Implemented tuple-based keys `(year, sequence)` to handle years with multiple OS releases (e.g., Mac OS X Developer Previews in 1999-2000)
+- **Classic Mac OS platform**: Separated Classic Mac OS (1984-2001) as a distinct platform from modern macOS
+- **Mac OS X Developer Previews**: Added individual entries for Dev Preview 1, 2, 3, 4, and Public Beta (1999-2000) with their respective codenames (Beaker1N5, Beaker, Bunsen, Gonzo, Kodiak)
+- **iPad history expansion**: Added iPad's iOS usage period (2010-2018) showing the iPad launched with iPhone OS 3.2 and used iOS until iPadOS split in 2019
+- **Classic Mac OS completeness**: 
+  - System 5.0 (1987) with MultiFinder
+  - Mac OS 9.2.2 (2001) - the final Classic Mac OS release (Limelight)
+  - Updated System 6.0 codenames (Antares/Big Deal/SixPack/Terminator)
+- **Future OS versions**: Added version 27 (2026) entries for all platforms:
+  - macOS 27 (Honeycrisp)
+  - iOS 27 (Buttercup)
+  - iPadOS 27 (Buttercup)
+  - watchOS 27 (Orchid)
+  - tvOS 27 (Lotus)
+  - visionOS 27 (Eclipse)
+  - audioOS 27
+- **Enhanced platform browsing**: Expanded to 8 platforms (Classic Mac OS, macOS, iOS, iPadOS, watchOS, tvOS, visionOS, audioOS)
+
+### Changed
+- **Major architectural refactor**: Migrated from simple year-based dictionary keys to support both integer keys and tuple keys for multiple releases per year
+- **Display logic improvements**: Each release now appears on its own line when multiple versions exist for a given year
+- **Year range handling**: Updated `get_year_from_key()` and `sort_key_for_versions()` functions to properly handle both integer and tuple-based keys
+- **README updates**: Comprehensive documentation updates reflecting the new architecture and expanded dataset
+
+### Technical Notes
+- The tuple key format `(year, sequence)` allows multiple entries per year while maintaining chronological ordering
+- Display functions now iterate through sorted keys using custom `sort_key_for_versions()` for proper ordering
+- Backward compatibility maintained for single-release years which continue to use integer keys
+
 ## [1.1.0] - 2025-10-08
 ### Added
 - Data for the year 2026.

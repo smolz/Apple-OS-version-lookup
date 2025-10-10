@@ -2,21 +2,32 @@
 
 # Central data store for all OS versions
 OS_DATA = {
-    "macOS": {
+    "Classic Mac OS": {
         "start_year": 1984,
         "versions": {
             1984: {"version": "System 1.0", "codename": "System Software"},
             1985: {"version": "System 2.0", "codename": "System Software"},
             1986: {"version": "System 3.0", "codename": "System Software"},
-            1987: {"version": "System 4.0", "codename": "System Software"},
-            1988: {"version": "System 6.0", "codename": "System Software"},
+            1987: {"version": "4.0 → 5.0", "codename": "System Software 4.0 → 5.0 (MultiFinder)"},
+            1988: {"version": "System 6.0", "codename": "Antares/Big Deal/SixPack/Terminator"},
             1991: {"version": "System 7.0", "codename": "Blue / Big Bang"},
             1994: {"version": "System 7.5", "codename": "Mozart / Capone"},
             1997: {"version": "Mac OS 8", "codename": "Tempo"},
             1998: {"version": "Mac OS 8.5", "codename": "Allegro"},
             1999: {"version": "Mac OS 9", "codename": "Sonata"},
             2000: {"version": "Mac OS 9.0.4", "codename": "Fortissimo"},
-            2001: {"version": "10.0", "codename": "Cheetah"},
+            2001: {"version": "Mac OS 9.2.2", "codename": "Limelight (final Classic Mac OS release)"},
+        }
+    },
+    "macOS": {
+        "start_year": 1999,
+        "versions": {
+            (1999, 1): {"version": "Dev Preview 1", "codename": "Beaker1N5"},
+            (1999, 2): {"version": "Dev Preview 2", "codename": "Beaker"},
+            (2000, 1): {"version": "Dev Preview 3", "codename": "Bunsen"},
+            (2000, 2): {"version": "Dev Preview 4", "codename": "Gonzo"},
+            (2000, 3): {"version": "Public Beta", "codename": "Kodiak"},
+            2001: {"version": "10.0", "codename": "Cheetah/Cyan"},
             2002: {"version": "10.1", "codename": "Puma"},
             2003: {"version": "10.2", "codename": "Jaguar"},
             2004: {"version": "10.3", "codename": "Panther (Pinot)"},
@@ -38,7 +49,7 @@ OS_DATA = {
             2023: {"version": "14", "codename": "Sonoma (Sunburst)"},
             2024: {"version": "15", "codename": "Sequoia (Glow)"},
             2025: {"version": "26", "codename": "Tahoe (Cheer)"},
-            2026: {"version": "27", "codename": "Everest (Summit)"}, # Example new entry
+            2026: {"version": "27", "codename": "TBD (Honeycrisp)"},
         }
     },
     "iOS": {
@@ -63,11 +74,21 @@ OS_DATA = {
             2023: {"version": "17.0", "codename": "iOS 17 (Dawn)"},
             2024: {"version": "18.0", "codename": "iOS 18 (Crystal)"},
             2025: {"version": "26", "codename": "iOS 26 (Luck)"},
+            2026: {"version": "27", "codename": "iOS 27 (Buttercup)"},
         }
     },
     "iPadOS": {
-        "start_year": 2019,
+        "start_year": 2010,
         "versions": {
+            2010: {"version": "3.2 → 4.2", "codename": "iPad launched with iPhone OS 3.2 (Wildcat), updated to iOS 4.2 (Apex)"},
+            2011: {"version": "5.0", "codename": "iPad with iOS 5 (Telluride)"},
+            2012: {"version": "6.0", "codename": "iPad with iOS 6 (Sundance)"},
+            2013: {"version": "7.0", "codename": "iPad with iOS 7 (Innsbruck)"},
+            2014: {"version": "8.0", "codename": "iPad with iOS 8 (Okemo)"},
+            2015: {"version": "9.0", "codename": "iPad with iOS 9 (Monarch)"},
+            2016: {"version": "10.0", "codename": "iPad with iOS 10 (Whitetail)"},
+            2017: {"version": "11.0", "codename": "iPad with iOS 11 (Tigris)"},
+            2018: {"version": "12.0", "codename": "iPad with iOS 12 (Peace)"},
             2019: {"version": "13.0", "codename": "iPadOS 13 (Yukon)"},
             2020: {"version": "14.0", "codename": "iPadOS 14 (Azul)"},
             2021: {"version": "15.0", "codename": "iPadOS 15 (Sky)"},
@@ -75,6 +96,7 @@ OS_DATA = {
             2023: {"version": "17.0", "codename": "iPadOS 17 (Dawn)"},
             2024: {"version": "18.0", "codename": "iPadOS 18 (Crystal)"},
             2025: {"version": "26", "codename": "iPadOS 26 (Luck)"},
+            2026: {"version": "27", "codename": "iPadOS 27 (Buttercup)"},
         }
     },
     "watchOS": {
@@ -91,6 +113,7 @@ OS_DATA = {
             2023: {"version": "9.0", "codename": "watchOS 9 (Laguna)"},
             2024: {"version": "10.0/11.0", "codename": "watchOS 10 (Palawan) / watchOS 11 (Santorini)"},
             2025: {"version": "26", "codename": "watchOS 26"},
+            2026: {"version": "27", "codename": "watchOS 27 (Orchid)"},
         }
     },
     "tvOS": {
@@ -114,6 +137,7 @@ OS_DATA = {
             2023: {"version": "17.0", "codename": "tvOS 17 (Starlight)"},
             2024: {"version": "18.0", "codename": "tvOS 18 (Sapphire)"},
             2025: {"version": "26", "codename": "tvOS 26 (Lotus)"},
+            2026: {"version": "27", "codename": "tvOS 27 (Lotus)"},
         }
     },
     "visionOS": {
@@ -122,6 +146,7 @@ OS_DATA = {
             2023: {"version": "1.0", "codename": "visionOS 1 (Borealis/Oak)"},
             2024: {"version": "2.0", "codename": "visionOS 2 (Constellation)"},
             2025: {"version": "26", "codename": "visionOS 26 (Discovery)"},
+            2026: {"version": "27", "codename": "visionOS 27 (Eclipse)"},
         }
     },
     "audioOS": {
@@ -135,23 +160,46 @@ OS_DATA = {
             2023: {"version": "17.0", "codename": "audioOS 17"},
             2024: {"version": "18.0", "codename": "audioOS 18"},
             2025: {"version": "26", "codename": "audioOS 26"},
+            2026: {"version": "27", "codename": "audioOS 27"},
         }
     }
 }
 
 # Dynamically determine the year range from the data
+# Handle both int keys and tuple keys (year, sequence)
+def get_year_from_key(key):
+    return key[0] if isinstance(key, tuple) else key
+
+def sort_key_for_versions(key):
+    """Create a sortable key that handles both int and tuple keys"""
+    if isinstance(key, tuple):
+        return key  # (year, sequence)
+    else:
+        return (key, 0)  # Convert int year to (year, 0) for sorting
+
 MIN_YEAR = min(data['start_year'] for data in OS_DATA.values())
-MAX_YEAR = max(max(data['versions'].keys()) for data in OS_DATA.values() if data['versions'])
+MAX_YEAR = max(get_year_from_key(key) for data in OS_DATA.values() for key in data['versions'].keys() if data['versions'])
 
 
 def get_os_versions(year):
     """
     Returns all Apple operating system versions released in the given year.
+    Returns a dict where each OS maps to a list of version entries for that year.
     """
     result = {}
     for os_name, data in OS_DATA.items():
-        default_message = "Not released yet" if year < data["start_year"] else "No version released this year"
-        result[os_name] = data["versions"].get(year, {"version": "N/A", "codename": default_message})
+        # Find all entries for this year (handle both int keys and tuple keys)
+        entries = []
+        for key in sorted(data["versions"].keys(), key=sort_key_for_versions):
+            key_year = get_year_from_key(key)
+            if key_year == year:
+                entries.append(data["versions"][key])
+        
+        if entries:
+            result[os_name] = entries
+        else:
+            default_message = "Not released yet" if year < data["start_year"] else "No version released this year"
+            result[os_name] = [{"version": "N/A", "codename": default_message}]
     return result
 
 def display_all_releases():
@@ -177,25 +225,31 @@ def display_all_releases():
         
         # Check if this year has any actual releases
         for os_name in os_names:
-            if os_versions[os_name]["version"] != "N/A":
-                if (os_versions[os_name]["version"] != last_displayed[os_name]["version"] or 
-                    os_versions[os_name]["codename"] != last_displayed[os_name]["codename"]):
-                    year_has_releases = True
-                    break
+            for version_info in os_versions[os_name]:
+                if version_info["version"] != "N/A":
+                    if (version_info["version"] != last_displayed[os_name]["version"] or 
+                        version_info["codename"] != last_displayed[os_name]["codename"]):
+                        year_has_releases = True
+                        break
+            if year_has_releases:
+                break
         
         if year_has_releases:
             print(f"\n{year}:")
             print("-" * 80)
             
             for os_name in os_names:
-                version_info = os_versions[os_name]
-                
-                # Only display if it's a real release (not N/A) and different from the last displayed
-                if (version_info["version"] != "N/A" and 
-                    (version_info["version"] != last_displayed[os_name]["version"] or 
-                     version_info["codename"] != last_displayed[os_name]["codename"])):
-                    print(f"{os_name:<8} Version {version_info['version']:<15} - {version_info['codename']}")
-                    last_displayed[os_name] = version_info.copy()  # Make a copy to avoid reference issues
+                for version_info in os_versions[os_name]:
+                    # Only display if it's a real release (not N/A) and different from the last displayed
+                    if (version_info["version"] != "N/A" and 
+                        (version_info["version"] != last_displayed[os_name]["version"] or 
+                         version_info["codename"] != last_displayed[os_name]["codename"])):
+                        # Skip "Version" prefix for entries that already contain descriptive text
+                        if "Dev Preview" in version_info["version"] or "Public Beta" in version_info["version"]:
+                            print(f"{os_name:<16} {version_info['version']:<23} - {version_info['codename']}")
+                        else:
+                            print(f"{os_name:<16} Version {version_info['version']:<15} - {version_info['codename']}")
+                        last_displayed[os_name] = version_info.copy()  # Make a copy to avoid reference issues
 
 def display_platform_releases(platform):
     """
@@ -205,38 +259,46 @@ def display_platform_releases(platform):
     print("=" * 70)
     
     platform_data = OS_DATA[platform]["versions"]
-    # Iterate through the sorted years for the selected platform
-    for year in sorted(platform_data.keys()):
-        version_info = platform_data[year]
-        print(f"{year}: Version {version_info['version']:<15} - {version_info['codename']}")
+    # Iterate through the sorted keys (handles both int and tuple keys with custom sort)
+    for key in sorted(platform_data.keys(), key=sort_key_for_versions):
+        version_info = platform_data[key]
+        year = get_year_from_key(key)
+        
+        # Skip "Version" prefix for entries that already contain descriptive text
+        if "Dev Preview" in version_info["version"] or "Public Beta" in version_info["version"]:
+            print(f"{year}: {version_info['version']:<31} - {version_info['codename']}")
+        else:
+            print(f"{year}: Version {version_info['version']:<15} - {version_info['codename']}")
 
 def platform_menu():
     """
     Handles the platform-specific menu and options.
     """
     platforms = {
-        "1": "macOS",
-        "2": "iOS", 
-        "3": "iPadOS",
-        "4": "watchOS",
-        "5": "tvOS",
-        "6": "visionOS",
-        "7": "audioOS"
+        "1": "Classic Mac OS",
+        "2": "macOS",
+        "3": "iOS", 
+        "4": "iPadOS",
+        "5": "watchOS",
+        "6": "tvOS",
+        "7": "visionOS",
+        "8": "audioOS"
     }
     
     while True:
         try:
             print("\nSelect a platform:")
-            print("1. macOS")
-            print("2. iOS")
-            print("3. iPadOS") 
-            print("4. watchOS")
-            print("5. tvOS")
-            print("6. visionOS")
-            print("7. audioOS")
+            print("1. Classic Mac OS")
+            print("2. macOS")
+            print("3. iOS")
+            print("4. iPadOS") 
+            print("5. watchOS")
+            print("6. tvOS")
+            print("7. visionOS")
+            print("8. audioOS")
             print("b. Back to main menu")
             
-            platform_choice = input("\nEnter your choice (1-7 or b): ")
+            platform_choice = input("\nEnter your choice (1-8 or b): ")
             
             if platform_choice.lower() == 'b':
                 break
@@ -272,11 +334,16 @@ def platform_menu():
                             continue
                             
                         os_versions = get_os_versions(year)
-                        version_info = os_versions[selected_platform]
+                        version_entries = os_versions[selected_platform]
                         
                         print(f"\n{selected_platform} in {year}:")
                         print("-" * 50)
-                        print(f"Version {version_info['version']:<15} - {version_info['codename']}")
+                        for version_info in version_entries:
+                            # Skip "Version" prefix for entries that already contain descriptive text
+                            if "Dev Preview" in version_info["version"] or "Public Beta" in version_info["version"]:
+                                print(f"{version_info['version']:<31} - {version_info['codename']}")
+                            else:
+                                print(f"Version {version_info['version']:<15} - {version_info['codename']}")
                     
                     else:
                         print("Invalid choice. Please try again.")
@@ -318,8 +385,13 @@ def main():
                 
                 print(f"\nOS versions released in {year}:")
                 print("-" * 80)
-                for os_name, version_info in os_versions.items():
-                    print(f"{os_name:<8} Version {version_info['version']:<15} - {version_info['codename']}")
+                for os_name, version_entries in os_versions.items():
+                    for version_info in version_entries:
+                        # Skip "Version" prefix for entries that already contain descriptive text
+                        if "Dev Preview" in version_info["version"] or "Public Beta" in version_info["version"]:
+                            print(f"{os_name:<16} {version_info['version']:<23} - {version_info['codename']}")
+                        else:
+                            print(f"{os_name:<16} Version {version_info['version']:<15} - {version_info['codename']}")
             
             elif choice == '2':
                 display_all_releases()
