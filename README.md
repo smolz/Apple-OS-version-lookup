@@ -127,7 +127,7 @@ Select a specific platform to explore its complete version history or look up a 
 
 The page has:
 - A timeline with one lane per platform; click or tap a year to open it
-- A year view showing each platform's release(s), or what was current, not yet released, or discontinued; click a discontinued platform to jump to its last release year
+- A year view showing each platform's release(s), or what was current, not yet released, or discontinued; click a platform without a release that year to jump to its first, current, or last release year
 - A full release list with platform filters and search across versions and codenames
 - Links to a specific year (for example `index.html#year-2007`) and left/right arrow keys to step through years
 

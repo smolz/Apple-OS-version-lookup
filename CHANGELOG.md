@@ -5,6 +5,10 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.6.0] - 2026-12-29
+### Added
+- **Web page**: every empty card in the year view now links somewhere useful: "Not released yet" goes to the platform's first release year, and "No release this year" goes to the year of its current release
+
 ## [2.5.0] - 2026-12-29
 ### Added
 - **Web page**: "Discontinued" cards in the year view are now links; clicking one jumps to that platform's last release year (e.g. Classic Mac OS goes to 2001)

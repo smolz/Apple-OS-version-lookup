@@ -127,7 +127,7 @@ tr.sel td.y a{color:var(--pink)}
 .foot p+p{margin-top:8px}
 </style>
 <div class="wrap">
-<p>Generated from <code>apple_os_lookup_all.py</code>, project version 2.5.0, on 2026-12-29. Codenames are compiled from public sources such as Wikipedia's <a href="https://en.wikipedia.org/wiki/List_of_Apple_codenames">List of Apple codenames</a> and The Apple Wiki; early or leaked codenames are marked in the entry.</p>
+<p>Generated from <code>apple_os_lookup_all.py</code>, project version 2.6.0, on 2026-12-29. Codenames are compiled from public sources such as Wikipedia's <a href="https://en.wikipedia.org/wiki/List_of_Apple_codenames">List of Apple codenames</a> and The Apple Wiki; early or leaked codenames are marked in the entry.</p>
 <p>Licensed under the GNU AGPL v3.0. Apple, Mac, macOS, iOS, iPadOS, watchOS, tvOS and visionOS are trademarks of Apple Inc. This project is not affiliated with Apple.</p>
 </div>
 </footer>
@@ -199,10 +199,12 @@ function renderYear() {
     const name = esc(p.name), e = got.filter(r => r.p === p.name);
     if (e.length) return `<div class="card"><h3>${name}</h3><ul>${e.map(r =>
       `<li><div class="v">${esc(label(r.v))}</div><div class="c">${esc(r.c)}</div></li>`).join('')}</ul></div>`;
-    if (year < p.start) return `<div class="card off"><h3>${name}</h3><div class="v">Not released yet</div><div class="c">First release ${p.start}</div></div>`;
+    const first = R.find(r => r.p === p.name);
+    if (year < p.start && first) return `<a class="card off" href="#year-${first.y}" data-y="${first.y}" aria-label="${name}, not released yet. Go to ${first.y}, its first release"><h3>${name}</h3><div class="v">Not released yet</div><div class="c">First release ${first.y}</div><div class="go">Go to ${first.y} &#8250;</div></a>`;
     const prior = R.filter(r => r.p === p.name && r.y < year).pop();
     if (lastYear[p.name] < year && prior) return `<a class="card off" href="#year-${prior.y}" data-y="${prior.y}" aria-label="${name}, discontinued. Go to ${prior.y}, its last release"><h3>${name}</h3><div class="v">Discontinued</div><div class="c">Last release: ${esc(label(prior.v))}, ${prior.y}</div><div class="go">Go to ${prior.y} &#8250;</div></a>`;
-    return `<div class="card off"><h3>${name}</h3><div class="v">No release this year</div>${prior ? `<div class="c">Current: ${esc(label(prior.v))}, ${prior.y}</div>` : ''}</div>`;
+    if (prior) return `<a class="card off" href="#year-${prior.y}" data-y="${prior.y}" aria-label="${name}, no release this year. Go to ${prior.y}, its current release"><h3>${name}</h3><div class="v">No release this year</div><div class="c">Current: ${esc(label(prior.v))}, ${prior.y}</div><div class="go">Go to ${prior.y} &#8250;</div></a>`;
+    return `<div class="card off"><h3>${name}</h3><div class="v">${year < p.start ? 'Not released yet' : 'No release this year'}</div></div>`;
   }).join('');
 }
 
