@@ -33,9 +33,9 @@ OS_DATA = {
         "start_year": 1999,
         "versions": {
             (1999, 1): {"version": "Dev Preview 1", "codename": "Beaker1N5"},
-            (1999, 2): {"version": "Dev Preview 2", "codename": "Beaker"},
-            (2000, 1): {"version": "Dev Preview 3", "codename": "Bunsen"},
-            (2000, 2): {"version": "Dev Preview 4", "codename": "Gonzo"},
+            (1999, 2): {"version": "Dev Preview 2", "codename": "Beaker (Muppets-themed build name)"},
+            (2000, 1): {"version": "Dev Preview 3", "codename": "Bunsen (Muppets-themed build name)"},
+            (2000, 2): {"version": "Dev Preview 4", "codename": "Gonzo (Muppets-themed build name)"},
             (2000, 3): {"version": "Public Beta", "codename": "Kodiak"},
             (2001, 1): {"version": "10.0", "codename": "Cheetah"},
             (2001, 2): {"version": "10.1", "codename": "Puma"},

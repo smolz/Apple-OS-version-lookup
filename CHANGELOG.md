@@ -5,6 +5,10 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.4.1] - 2026-12-29
+### Changed
+- Mac OS X Developer Previews 2-4 (Beaker, Bunsen, Gonzo) now note that they were part of a short-lived Muppets-themed series of internal build names
+
 ## [2.4.0] - 2026-12-29
 ### Added
 - **Rhapsody / Mac OS X Server 1.x platform** (1997-2000): Developer Release 1 (Grail), Developer Release 2 (Titan), Mac OS X Server 1.0 (Hera) and 1.2 (Pele), with their build identifiers
