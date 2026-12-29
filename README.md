@@ -113,6 +113,24 @@ Shows the complete chronological history of all Apple operating systems.
 #### Option 3: Browse by platform
 Select a specific platform to explore its complete version history or look up a specific year.
 
+### Web Front End
+
+`docs/index.html` is a self-contained web page built from the same `OS_DATA` as the command-line tool. It needs no server and no installs: open it in any browser, or serve the `docs/` folder with GitHub Pages.
+
+The page has:
+- A timeline with one lane per platform; click or tap a year to open it
+- A year view showing each platform's release(s), or what was current, not yet released, or discontinued
+- A full release list with platform filters and search across versions and codenames
+- Links to a specific year (for example `index.html#year-2007`) and left/right arrow keys to step through years
+
+After changing any data in `apple_os_lookup_all.py`, rebuild the page:
+
+```bash
+python3 export_web.py
+```
+
+The page layout lives in `web/template.html`; `export_web.py` fills in the data, the project version (from `CHANGELOG.md`) and the build date.
+
 ## Key Historical Notes
 
 ### Apple's Versioning Changes

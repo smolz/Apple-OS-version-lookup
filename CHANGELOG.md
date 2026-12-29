@@ -5,6 +5,15 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.2.0] - 2026-12-29
+### Added
+- **Web front end**: `docs/index.html`, a self-contained static page (no server, no dependencies) with:
+  - A timeline chart with one lane per platform; click or tap a year to open it
+  - A year view showing each platform's release(s), or what was current, not yet released, or discontinued
+  - A full release list with platform filters and search across versions and codenames
+  - Shareable links to a year (`#year-2007`) and left/right arrow keys to step through years
+- **`export_web.py`**: Builds `docs/index.html` from `web/template.html`, embedding `OS_DATA` from `apple_os_lookup_all.py` so the CLI data stays the single source of truth. Re-run it after any data change.
+
 ## [2.1.0] - 2026-12-12
 ### Changed
 - **Version 27 releases confirmed**: All version 27 platforms shipped on September 14, 2026; entries updated from leaked to released data:
