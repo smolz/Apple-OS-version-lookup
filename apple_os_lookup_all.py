@@ -15,8 +15,9 @@ OS_DATA = {
             1997: {"version": "Mac OS 8", "codename": "Tempo"},
             1998: {"version": "Mac OS 8.5", "codename": "Allegro"},
             1999: {"version": "Mac OS 9", "codename": "Sonata"},
-            2000: {"version": "Mac OS 9.0.4", "codename": "Fortissimo"},
-            2001: {"version": "Mac OS 9.2.2", "codename": "Limelight (final Classic Mac OS release)"},
+            2000: {"version": "Mac OS 9.0.4", "codename": "Minuet"},
+            (2001, 1): {"version": "Mac OS 9.1", "codename": "Fortissimo"},
+            (2001, 2): {"version": "Mac OS 9.2.2", "codename": "LU1 / Limelight Update 1 (final Classic Mac OS release)"},
         }
     },
     "macOS": {
@@ -27,13 +28,13 @@ OS_DATA = {
             (2000, 1): {"version": "Dev Preview 3", "codename": "Bunsen"},
             (2000, 2): {"version": "Dev Preview 4", "codename": "Gonzo"},
             (2000, 3): {"version": "Public Beta", "codename": "Kodiak"},
-            2001: {"version": "10.0", "codename": "Cheetah/Cyan"},
-            2002: {"version": "10.1", "codename": "Puma"},
-            2003: {"version": "10.2", "codename": "Jaguar"},
-            2004: {"version": "10.3", "codename": "Panther (Pinot)"},
+            (2001, 1): {"version": "10.0", "codename": "Cheetah/Cyan"},
+            (2001, 2): {"version": "10.1", "codename": "Puma"},
+            2002: {"version": "10.2", "codename": "Jaguar"},
+            2003: {"version": "10.3", "codename": "Panther (Pinot)"},
             2005: {"version": "10.4", "codename": "Tiger (Merlot)"},
             2007: {"version": "10.5", "codename": "Leopard (Chablis)"},
-            2009: {"version": "10.6", "codename": "Snow Leopard (Moscone)"},
+            2009: {"version": "10.6", "codename": "Snow Leopard"},
             2011: {"version": "10.7", "codename": "Lion (Barolo)"},
             2012: {"version": "10.8", "codename": "Mountain Lion (Zinfandel)"},
             2013: {"version": "10.9", "codename": "Mavericks (Cabernet)"},
@@ -49,7 +50,7 @@ OS_DATA = {
             2023: {"version": "14", "codename": "Sonoma (Sunburst)"},
             2024: {"version": "15", "codename": "Sequoia (Glow)"},
             2025: {"version": "26", "codename": "Tahoe (Cheer)"},
-            2026: {"version": "27", "codename": "TBD (Honeycrisp)"},
+            2026: {"version": "27", "codename": "Golden Gate (Fizz; early codename Honeycrisp)"},
         }
     },
     "iOS": {
@@ -74,7 +75,7 @@ OS_DATA = {
             2023: {"version": "17.0", "codename": "iOS 17 (Dawn)"},
             2024: {"version": "18.0", "codename": "iOS 18 (Crystal)"},
             2025: {"version": "26", "codename": "iOS 26 (Luck)"},
-            2026: {"version": "27", "codename": "iOS 27 (Buttercup)"},
+            2026: {"version": "27", "codename": "iOS 27 (Rave; early codename Buttercup)"},
         }
     },
     "iPadOS": {
@@ -96,23 +97,24 @@ OS_DATA = {
             2023: {"version": "17.0", "codename": "iPadOS 17 (Dawn)"},
             2024: {"version": "18.0", "codename": "iPadOS 18 (Crystal)"},
             2025: {"version": "26", "codename": "iPadOS 26 (Luck)"},
-            2026: {"version": "27", "codename": "iPadOS 27 (Buttercup)"},
+            2026: {"version": "27", "codename": "iPadOS 27 (Rave; early codename Buttercup)"},
         }
     },
     "watchOS": {
         "start_year": 2015,
         "versions": {
-            2015: {"version": "1.0", "codename": "watchOS 1 (PeacockSummer)"},
-            2016: {"version": "2.0", "codename": "watchOS 2 (Fenway)"},
-            2017: {"version": "3.0", "codename": "watchOS 3 (Kauai)"},
-            2018: {"version": "4.0", "codename": "watchOS 4 (Maui)"},
-            2019: {"version": "5.0", "codename": "watchOS 5 (Lanikai)"},
-            2020: {"version": "6.0", "codename": "watchOS 6 (Kiholo)"},
-            2021: {"version": "7.0", "codename": "watchOS 7 (Kaiwa)"},
-            2022: {"version": "8.0", "codename": "watchOS 8 (Huntington)"},
-            2023: {"version": "9.0", "codename": "watchOS 9 (Laguna)"},
-            2024: {"version": "10.0/11.0", "codename": "watchOS 10 (Palawan) / watchOS 11 (Santorini)"},
-            2025: {"version": "26", "codename": "watchOS 26"},
+            (2015, 1): {"version": "1.0", "codename": "watchOS 1 (SkiHill)"},
+            (2015, 2): {"version": "2.0", "codename": "watchOS 2 (Bondi)"},
+            2016: {"version": "3.0", "codename": "watchOS 3 (Daytona)"},
+            2017: {"version": "4.0", "codename": "watchOS 4 (Fortune)"},
+            2018: {"version": "5.0", "codename": "watchOS 5 (Glory)"},
+            2019: {"version": "6.0", "codename": "watchOS 6 (Grace)"},
+            2020: {"version": "7.0", "codename": "watchOS 7 (Hunter)"},
+            2021: {"version": "8.0", "codename": "watchOS 8 (Jupiter)"},
+            2022: {"version": "9.0", "codename": "watchOS 9 (Kincaid)"},
+            2023: {"version": "10.0", "codename": "watchOS 10 (Lighthouse)"},
+            2024: {"version": "11.0", "codename": "watchOS 11 (Moonstone)"},
+            2025: {"version": "26", "codename": "watchOS 26 (Nepali)"},
             2026: {"version": "27", "codename": "watchOS 27 (Orchid)"},
         }
     },
@@ -136,7 +138,7 @@ OS_DATA = {
             2022: {"version": "16.0", "codename": "tvOS 16 (Paris)"},
             2023: {"version": "17.0", "codename": "tvOS 17 (Starlight)"},
             2024: {"version": "18.0", "codename": "tvOS 18 (Sapphire)"},
-            2025: {"version": "26", "codename": "tvOS 26 (Lotus)"},
+            2025: {"version": "26", "codename": "tvOS 26 (Charisma)"},
             2026: {"version": "27", "codename": "tvOS 27 (Lotus)"},
         }
     },
@@ -152,7 +154,8 @@ OS_DATA = {
     "audioOS": {
         "start_year": 2018,
         "versions": {
-            2018: {"version": "12.0", "codename": "audioOS 12 (Peace)"},
+            (2018, 1): {"version": "11", "codename": "audioOS 11 (Cinar/Emet/Fatsa/Gebze)"},
+            (2018, 2): {"version": "12.0", "codename": "audioOS 12 (Peace)"},
             2019: {"version": "13.0", "codename": "audioOS 13 (Yukon)"},
             2020: {"version": "14.0", "codename": "audioOS 14 (Archer)"},
             2021: {"version": "15.0", "codename": "audioOS 15 (Satellite)"},
@@ -160,7 +163,7 @@ OS_DATA = {
             2023: {"version": "17.0", "codename": "audioOS 17"},
             2024: {"version": "18.0", "codename": "audioOS 18"},
             2025: {"version": "26", "codename": "audioOS 26"},
-            2026: {"version": "27", "codename": "audioOS 27"},
+            2026: {"version": "27", "codename": "HomePod Software 27"},
         }
     }
 }

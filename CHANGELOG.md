@@ -5,6 +5,22 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.1.0] - 2026-12-12
+### Changed
+- **Version 27 releases confirmed**: All version 27 platforms shipped on September 14, 2026; entries updated from leaked to released data:
+  - macOS 27 Golden Gate (Fizz; early codename Honeycrisp)
+  - iOS 27 / iPadOS 27 (Rave; early codename Buttercup)
+  - HomePod Software 27 (Apple's release name for audioOS 27)
+- Added missing codenames: watchOS 26 (Nepali), tvOS 26 (Charisma)
+
+### Fixed
+- **watchOS release years**: watchOS 1 and 2 both shipped in 2015; every later release moved back one year (watchOS 3 in 2016 through watchOS 11 in 2024). watchOS 10 and 11 are no longer combined in 2024.
+- **watchOS codenames 1–11**: Replaced unsourced names with the documented ones (SkiHill, Bondi, Daytona, Fortune, Glory, Grace, Hunter, Jupiter, Kincaid, Lighthouse, Moonstone)
+- **Mac OS X release years**: 10.1 Puma moved to 2001 (alongside 10.0), 10.2 Jaguar to 2002, 10.3 Panther to 2003
+- **Snow Leopard**: Removed unsourced "Moscone" codename
+- **Classic Mac OS codenames**: 9.0.4 is Minuet; added 9.1 (Fortissimo, 2001); 9.2.2 is LU1 (Limelight Update 1)
+- **audioOS 11**: Added HomePod's launch software (2018, Cinar/Emet/Fatsa/Gebze)
+
 ## [2.0.0] - 2025-10-10
 ### Added
 - **Multiple releases per year support**: Implemented tuple-based keys `(year, sequence)` to handle years with multiple OS releases (e.g., Mac OS X Developer Previews in 1999-2000)

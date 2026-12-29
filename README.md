@@ -44,7 +44,7 @@ A comprehensive Python script for looking up Apple operating system versions and
 ### watchOS (2015-2026)
 - **watchOS 1-11**: Apple Watch operating systems
 - **watchOS 26-27**: Year-based versioning (2025-2026)
-- **Codenames**: Beach-themed names (Maui, Lanikai, Santorini, Orchid, etc.)
+- **Codenames**: SkiHill, Bondi, Daytona, Fortune, Glory ... Moonstone, Nepali, Orchid
 
 ### tvOS (2007-2026)
 - **Apple TV 1st Gen**: Mac OS X-based software (1.0-3.0)
@@ -58,8 +58,8 @@ A comprehensive Python script for looking up Apple operating system versions and
 - **Codenames**: Space/exploration themed (Borealis, Constellation, Discovery, Eclipse)
 
 ### audioOS (2018-2026)
-- **audioOS 12-18**: HomePod operating system
-- **audioOS 26-27**: Year-based versioning (2025-2026)
+- **audioOS 11-18**: HomePod operating system
+- **audioOS 26-27**: Year-based versioning (2025-2026); Apple calls the 27 release "HomePod Software 27"
 - **Codenames**: Shares naming with other platforms
 
 ## Installation & Usage
@@ -89,20 +89,22 @@ q. Quit
 ```
 
 #### Option 1: Look up by year
-Enter any year from 1984-2025 to see all Apple OS versions released that year.
+Enter any year from 1984-2026 to see all Apple OS versions released that year.
 
 **Example:**
 ```
-Enter a year (1984-2025): 2007
+Enter a year (1984-2026): 2007
 
 OS versions released in 2007:
-macOS:    Version  10.5 - Leopard (Chablis)
-iOS:      Version   1.0 - iPhone OS 1 (Alpine)
-iPadOS:   Version   N/A - Not released yet
-watchOS:  Version   N/A - Not released yet
-tvOS:     Version   1.0 - Apple TV 1st Gen Software 1.0 (Lobot)
-visionOS: Version   N/A - Not released yet
-audioOS:  Version   N/A - Not released yet
+--------------------------------------------------------------------------------
+Classic Mac OS   Version N/A             - No version released this year
+macOS            Version 10.5            - Leopard (Chablis)
+iOS              Version 1.0             - iPhone OS 1 (Alpine)
+iPadOS           Version N/A             - Not released yet
+watchOS          Version N/A             - Not released yet
+tvOS             Version 1.0             - Apple TV 1st Gen Software 1.0 (Lobot)
+visionOS         Version N/A             - Not released yet
+audioOS          Version N/A             - Not released yet
 ```
 
 #### Option 2: Display all releases
@@ -120,9 +122,9 @@ Select a specific platform to explore its complete version history or look up a 
 - **Platform Splits**: iPadOS split from iOS in 2019, tvOS became separate from iOS in 2015
 
 ### Codename Themes
-- **macOS**: Wine names (Merlot, Cabernet) then California locations (Yosemite, Mojave)
+- **macOS**: Internal codenames were big cats (10.0-10.2), then wines (Pinot, Merlot, Cabernet) through 10.10, then apple varieties (Gala, Fuji, Lobo) and assorted names; public names went from big cats to California landmarks (Yosemite, Mojave, Golden Gate)
 - **iOS**: Ski resorts and mountains (Alpine, Telluride, Innsbruck)
-- **watchOS**: Beaches and coastal locations (Maui, Santorini, Kauai)
+- **watchOS**: Mixed names (SkiHill, Bondi, Daytona, Moonstone, Orchid)
 - **tvOS**: Mixed themes including Star Wars references (Lobot, Lando) and various others
 - **visionOS**: Space and exploration themes (Borealis, Constellation, Discovery)
 
