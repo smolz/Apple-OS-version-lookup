@@ -75,6 +75,9 @@ button,input{font:inherit;color:inherit}
 .card .c{color:var(--mute)}
 .card.off{background:transparent;box-shadow:inset 0 0 0 1px var(--line)}
 .card.off .v{font-size:17px;font-weight:400;color:var(--mute)}
+a.card{display:block;color:inherit;text-decoration:none;cursor:pointer}
+a.card:hover{box-shadow:inset 0 0 0 1px var(--sky)}
+.card .go{color:var(--sky);font-size:14px;margin-top:6px}
 </style>
 <div class="wrap">
 <div class="head">
@@ -198,7 +201,7 @@ function renderYear() {
       `<li><div class="v">${esc(label(r.v))}</div><div class="c">${esc(r.c)}</div></li>`).join('')}</ul></div>`;
     if (year < p.start) return `<div class="card off"><h3>${name}</h3><div class="v">Not released yet</div><div class="c">First release ${p.start}</div></div>`;
     const prior = R.filter(r => r.p === p.name && r.y < year).pop();
-    if (lastYear[p.name] < year) return `<div class="card off"><h3>${name}</h3><div class="v">Discontinued</div>${prior ? `<div class="c">Last release: ${esc(label(prior.v))}, ${prior.y}</div>` : ''}</div>`;
+    if (lastYear[p.name] < year && prior) return `<a class="card off" href="#year-${prior.y}" data-y="${prior.y}" aria-label="${name}, discontinued. Go to ${prior.y}, its last release"><h3>${name}</h3><div class="v">Discontinued</div><div class="c">Last release: ${esc(label(prior.v))}, ${prior.y}</div><div class="go">Go to ${prior.y} &#8250;</div></a>`;
     return `<div class="card off"><h3>${name}</h3><div class="v">No release this year</div>${prior ? `<div class="c">Current: ${esc(label(prior.v))}, ${prior.y}</div>` : ''}</div>`;
   }).join('');
 }
@@ -257,6 +260,12 @@ $('rows').addEventListener('click', e => {
   if (!a) return;
   e.preventDefault();
   go(+a.dataset.y, true);
+});
+$('yearCards').addEventListener('click', e => {
+  const a = e.target.closest('a[data-y]');
+  if (!a) return;
+  e.preventDefault();
+  go(+a.dataset.y, $('year').getBoundingClientRect().top < 0);
 });
 document.addEventListener('keydown', e => {
   if (e.target.closest('input, textarea, select') || e.altKey || e.metaKey || e.ctrlKey) return;
