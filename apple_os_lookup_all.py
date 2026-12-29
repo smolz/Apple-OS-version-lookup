@@ -5,11 +5,11 @@ OS_DATA = {
     "Classic Mac OS": {
         "start_year": 1984,
         "versions": {
-            1984: {"version": "System 1.0", "codename": "System Software"},
-            1985: {"version": "System 2.0", "codename": "System Software"},
-            1986: {"version": "System 3.0", "codename": "System Software"},
-            1987: {"version": "4.0 → 5.0", "codename": "System Software 4.0 → 5.0 (MultiFinder)"},
-            1988: {"version": "System 6.0", "codename": "Antares/Big Deal/SixPack/Terminator"},
+            1984: {"version": "System 1.0", "codename": "No codename known"},
+            1985: {"version": "System 2.0", "codename": "No codename known"},
+            1986: {"version": "System 3.0", "codename": "No codename known"},
+            1987: {"version": "4.0 → 5.0", "codename": "No codename known (System 5 added MultiFinder)"},
+            1988: {"version": "System 6.0", "codename": "No codename known (later 6.0.x: Antares, Big Deal, SixPack, Terminator)"},
             1991: {"version": "System 7.0", "codename": "Blue / Big Bang"},
             1994: {"version": "System 7.5", "codename": "Mozart / Capone"},
             1997: {"version": "Mac OS 8", "codename": "Tempo"},
@@ -28,7 +28,7 @@ OS_DATA = {
             (2000, 1): {"version": "Dev Preview 3", "codename": "Bunsen"},
             (2000, 2): {"version": "Dev Preview 4", "codename": "Gonzo"},
             (2000, 3): {"version": "Public Beta", "codename": "Kodiak"},
-            (2001, 1): {"version": "10.0", "codename": "Cheetah/Cyan"},
+            (2001, 1): {"version": "10.0", "codename": "Cheetah"},
             (2001, 2): {"version": "10.1", "codename": "Puma"},
             2002: {"version": "10.2", "codename": "Jaguar"},
             2003: {"version": "10.3", "codename": "Panther (Pinot)"},
@@ -51,6 +51,7 @@ OS_DATA = {
             2024: {"version": "15", "codename": "Sequoia (Glow)"},
             2025: {"version": "26", "codename": "Tahoe (Cheer)"},
             2026: {"version": "27", "codename": "Golden Gate (Fizz; early codename Honeycrisp)"},
+            2027: {"version": "28 (expected)", "codename": "macOS 28 (Poppy) - unreleased, expected fall 2027"},
         }
     },
     "iOS": {
@@ -76,12 +77,13 @@ OS_DATA = {
             2024: {"version": "18.0", "codename": "iOS 18 (Crystal)"},
             2025: {"version": "26", "codename": "iOS 26 (Luck)"},
             2026: {"version": "27", "codename": "iOS 27 (Rave; early codename Buttercup)"},
+            2027: {"version": "28 (expected)", "codename": "iOS 28 (Bell) - unreleased, expected fall 2027"},
         }
     },
     "iPadOS": {
         "start_year": 2010,
         "versions": {
-            2010: {"version": "3.2 → 4.2", "codename": "iPad launched with iPhone OS 3.2 (Wildcat), updated to iOS 4.2 (Apex)"},
+            2010: {"version": "3.2 → 4.2.1", "codename": "iPad launched with iPhone OS 3.2 (Wildcat), updated to iOS 4.2.1 (Jasper)"},
             2011: {"version": "5.0", "codename": "iPad with iOS 5 (Telluride)"},
             2012: {"version": "6.0", "codename": "iPad with iOS 6 (Sundance)"},
             2013: {"version": "7.0", "codename": "iPad with iOS 7 (Innsbruck)"},
@@ -98,6 +100,7 @@ OS_DATA = {
             2024: {"version": "18.0", "codename": "iPadOS 18 (Crystal)"},
             2025: {"version": "26", "codename": "iPadOS 26 (Luck)"},
             2026: {"version": "27", "codename": "iPadOS 27 (Rave; early codename Buttercup)"},
+            2027: {"version": "28 (expected)", "codename": "iPadOS 28 (Bell) - unreleased, expected fall 2027"},
         }
     },
     "watchOS": {
@@ -116,15 +119,17 @@ OS_DATA = {
             2024: {"version": "11.0", "codename": "watchOS 11 (Moonstone)"},
             2025: {"version": "26", "codename": "watchOS 26 (Nepali)"},
             2026: {"version": "27", "codename": "watchOS 27 (Orchid)"},
+            2027: {"version": "28 (expected)", "codename": "watchOS 28 - unreleased; codename not yet reported"},
         }
     },
     "tvOS": {
         "start_year": 2007,
         "versions": {
             2007: {"version": "1.0", "codename": "Apple TV 1st Gen Software 1.0 (Lobot)"},
-            2008: {"version": "2.0", "codename": "Apple TV 1st Gen Software 2.0 (Lobot)"},
+            2008: {"version": "2.0", "codename": "Apple TV 1st Gen Software 2.0 (no codename known)"},
             2009: {"version": "3.0", "codename": "Apple TV 1st Gen Software 3.0 (Lando)"},
             2010: {"version": "4.0", "codename": "Apple TV iOS 4.0 (Mojave)"},
+            2011: {"version": "4.4", "codename": "Apple TV iOS 4.4 (Telluride)"},
             2012: {"version": "5.0", "codename": "Apple TV iOS 5.0 (Hoodoo)"},
             2013: {"version": "6.0", "codename": "Apple TV iOS 6.0 (Innsbruck)"},
             2014: {"version": "7.0", "codename": "Apple TV iOS 7.0 (Okemo)"},
@@ -140,6 +145,7 @@ OS_DATA = {
             2024: {"version": "18.0", "codename": "tvOS 18 (Sapphire)"},
             2025: {"version": "26", "codename": "tvOS 26 (Charisma)"},
             2026: {"version": "27", "codename": "tvOS 27 (Lotus)"},
+            2027: {"version": "28 (expected)", "codename": "tvOS 28 - unreleased; codename not yet reported"},
         }
     },
     "visionOS": {
@@ -149,21 +155,23 @@ OS_DATA = {
             2024: {"version": "2.0", "codename": "visionOS 2 (Constellation)"},
             2025: {"version": "26", "codename": "visionOS 26 (Discovery)"},
             2026: {"version": "27", "codename": "visionOS 27 (Eclipse)"},
+            2027: {"version": "28 (expected)", "codename": "visionOS 28 - unreleased; codename not yet reported"},
         }
     },
     "audioOS": {
         "start_year": 2018,
         "versions": {
-            (2018, 1): {"version": "11", "codename": "audioOS 11 (Cinar/Emet/Fatsa/Gebze)"},
+            (2018, 1): {"version": "11", "codename": "audioOS 11 (Cinar/Dalaman/Emet/Fatsa/Gebze)"},
             (2018, 2): {"version": "12.0", "codename": "audioOS 12 (Peace)"},
             2019: {"version": "13.0", "codename": "audioOS 13 (Yukon)"},
             2020: {"version": "14.0", "codename": "audioOS 14 (Archer)"},
             2021: {"version": "15.0", "codename": "audioOS 15 (Satellite)"},
             2022: {"version": "16.0", "codename": "audioOS 16 (Paris)"},
-            2023: {"version": "17.0", "codename": "audioOS 17"},
-            2024: {"version": "18.0", "codename": "audioOS 18"},
-            2025: {"version": "26", "codename": "audioOS 26"},
-            2026: {"version": "27", "codename": "HomePod Software 27"},
+            2023: {"version": "17.0", "codename": "audioOS 17 (Starlight)"},
+            2024: {"version": "18.0", "codename": "audioOS 18 (Sapphire)"},
+            2025: {"version": "26", "codename": "audioOS 26 (Charisma)"},
+            2026: {"version": "27", "codename": "HomePod Software 27 (Lotus)"},
+            2027: {"version": "28 (expected)", "codename": "HomePod Software 28 - unreleased; codename not yet reported"},
         }
     }
 }

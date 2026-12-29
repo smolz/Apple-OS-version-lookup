@@ -4,7 +4,7 @@ A comprehensive Python script for looking up Apple operating system versions and
 
 ## Features
 
-- **Complete Apple OS History**: From System 1.0 (1984) to the latest 2026 releases
+- **Complete Apple OS History**: From System 1.0 (1984) to the latest 2026 releases, plus the expected 2027 (version 28) releases and their reported codenames
 - **Internal Codenames**: Includes Apple's secret development codenames for all platforms
 - **All Apple Platforms**: Classic Mac OS, macOS, iOS, iPadOS, watchOS, tvOS, visionOS, and audioOS
 - **Multiple Releases Per Year**: Support for years with multiple OS releases (e.g., Mac OS X Developer Previews)
@@ -22,42 +22,42 @@ A comprehensive Python script for looking up Apple operating system versions and
 - **Mac OS 8-9**: Mac OS 8, 8.5, 9, 9.0.4, and 9.2.2 (final release)
 - **Codenames**: Blue, Mozart, Tempo, Sonata, Limelight, and more
 
-### macOS (1999-2026)
+### macOS (1999-2027)
 - **Developer Previews**: Mac OS X Dev Preview 1-4 and Public Beta (1999-2000)
 - **Mac OS X 10.0-10.15**: Cheetah through Catalina
 - **macOS 11-15**: Big Sur through Sequoia
 - **macOS 26-27**: Year-based versioning (Tahoe, future releases)
 - **Codenames**: Includes both public names (California locations) and internal codenames (wine names, apple varieties)
 
-### iOS (2007-2026)
+### iOS (2007-2027)
 - **iPhone OS 1-3**: Early iPhone operating systems
 - **iOS 4-18**: Modern iOS versions
 - **iOS 26**: New year-based versioning (2025)
 - **Codenames**: Ski resort themed internal names (Alpine, Big Bear, Kirkwood, etc.)
 
-### iPadOS (2010-2026)
+### iPadOS (2010-2027)
 - **iPad with iOS**: iPhone OS 3.2 through iOS 12 (2010-2018)
 - **iPadOS 13-18**: iPad-specific operating system (2019-2024)
 - **iPadOS 26-27**: Year-based versioning (2025-2026)
 - **Codenames**: Shares codenames with iOS
 
-### watchOS (2015-2026)
+### watchOS (2015-2027)
 - **watchOS 1-11**: Apple Watch operating systems
 - **watchOS 26-27**: Year-based versioning (2025-2026)
 - **Codenames**: SkiHill, Bondi, Daytona, Fortune, Glory ... Moonstone, Nepali, Orchid
 
-### tvOS (2007-2026)
+### tvOS (2007-2027)
 - **Apple TV 1st Gen**: Mac OS X-based software (1.0-3.0)
 - **Apple TV iOS**: iOS-based versions (4.0-7.0)
 - **Modern tvOS**: tvOS 9-18 and tvOS 26-27
 - **Codenames**: Star Wars themes early on, then varied themes
 
-### visionOS (2023-2026)
+### visionOS (2023-2027)
 - **visionOS 1-2**: Apple Vision Pro operating system
 - **visionOS 26-27**: Year-based versioning (2025-2026)
 - **Codenames**: Space/exploration themed (Borealis, Constellation, Discovery, Eclipse)
 
-### audioOS (2018-2026)
+### audioOS (2018-2027)
 - **audioOS 11-18**: HomePod operating system
 - **audioOS 26-27**: Year-based versioning (2025-2026); Apple calls the 27 release "HomePod Software 27"
 - **Codenames**: Shares naming with other platforms
@@ -89,11 +89,11 @@ q. Quit
 ```
 
 #### Option 1: Look up by year
-Enter any year from 1984-2026 to see all Apple OS versions released that year.
+Enter any year from 1984-2027 to see all Apple OS versions released that year.
 
 **Example:**
 ```
-Enter a year (1984-2026): 2007
+Enter a year (1984-2027): 2007
 
 OS versions released in 2007:
 --------------------------------------------------------------------------------

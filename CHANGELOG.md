@@ -5,6 +5,18 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.3.0] - 2026-12-29
+### Added
+- **2027 (version 28) entries** for all current platforms, marked "expected" and unreleased. Reported codenames: iOS 28 / iPadOS 28 (Bell), macOS 28 (Poppy), per Bloomberg's Mark Gurman (May 2026). No codenames have been reported for watchOS, tvOS, visionOS or HomePod Software 28.
+- **Apple TV Software 4.4** (2011, Telluride)
+- **audioOS codenames** from The Apple Wiki: 17 (Starlight), 18 (Sapphire), 26 (Charisma), 27 (Lotus); added Dalaman (11.2.5, HomePod launch build) to audioOS 11
+
+### Fixed
+- **iPad 2010**: updated to iOS 4.2.1 (Jasper), not iOS 4.2 (Apex); Apex is iOS 4.0, which never ran on iPad
+- **Apple TV Software 2.0**: removed "Lobot"; The Apple Wiki lists that codename for 1.0 only
+- **Mac OS X 10.0**: removed "Cyan", which was the codename for the Mac OS X project as a whole
+- **Classic Mac OS**: "System Software" was a product name, not a codename (System 1.0-5.0 now "No codename known"); System 6.0's listed codenames belong to the later 6.0.4-6.0.8 point releases and are now labelled that way
+
 ## [2.2.0] - 2026-12-29
 ### Added
 - **Web front end**: `docs/index.html`, a self-contained static page (no server, no dependencies) with:
