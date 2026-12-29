@@ -10,14 +10,23 @@ OS_DATA = {
             1986: {"version": "System 3.0", "codename": "No codename known"},
             1987: {"version": "4.0 → 5.0", "codename": "No codename known (System 5 added MultiFinder)"},
             1988: {"version": "System 6.0", "codename": "No codename known (later 6.0.x: Antares, Big Deal, SixPack, Terminator)"},
-            1991: {"version": "System 7.0", "codename": "Blue / Big Bang"},
+            1991: {"version": "System 7.0", "codename": "Blue / Big Bang / M80 / Pleiades"},
             1994: {"version": "System 7.5", "codename": "Mozart / Capone"},
             1997: {"version": "Mac OS 8", "codename": "Tempo"},
-            1998: {"version": "Mac OS 8.5", "codename": "Allegro"},
-            1999: {"version": "Mac OS 9", "codename": "Sonata"},
+            1998: {"version": "Mac OS 8.5", "codename": "Allegro / Scimitar"},
+            1999: {"version": "Mac OS 9", "codename": "Sonata (Wikipedia also lists Gershwin)"},
             2000: {"version": "Mac OS 9.0.4", "codename": "Minuet"},
             (2001, 1): {"version": "Mac OS 9.1", "codename": "Fortissimo"},
             (2001, 2): {"version": "Mac OS 9.2.2", "codename": "LU1 / Limelight Update 1 (final Classic Mac OS release)"},
+        }
+    },
+    "Rhapsody": {
+        "start_year": 1997,
+        "versions": {
+            1997: {"version": "DR1", "codename": "Rhapsody Developer Release 1 (Grail; build Grail1Z4)"},
+            1998: {"version": "DR2", "codename": "Rhapsody Developer Release 2 (Titan; build Titan1U)"},
+            1999: {"version": "Server 1.0", "codename": "Mac OS X Server 1.0 (Hera; build Hera1O9)"},
+            2000: {"version": "Server 1.2", "codename": "Mac OS X Server 1.2 (Pele; build Pele1Q10)"},
         }
     },
     "macOS": {
@@ -52,6 +61,16 @@ OS_DATA = {
             2025: {"version": "26", "codename": "Tahoe (Cheer)"},
             2026: {"version": "27", "codename": "Golden Gate (Fizz; early codename Honeycrisp)"},
             2027: {"version": "28 (expected)", "codename": "macOS 28 (Poppy) - unreleased, expected fall 2027"},
+        }
+    },
+    "Newton OS": {
+        "start_year": 1993,
+        "versions": {
+            (1993, 1): {"version": "1.0", "codename": "No codename known (original MessagePad)"},
+            (1993, 2): {"version": "1.1", "codename": "No codename known"},
+            1994: {"version": "1.3", "codename": "No codename known"},
+            1995: {"version": "2.0", "codename": "No codename known (first on MessagePad 120, December 1995)"},
+            1997: {"version": "2.1", "codename": "No codename known (MessagePad 2000, eMate 300; final release)"},
         }
     },
     "iOS": {
@@ -287,29 +306,33 @@ def platform_menu():
     """
     platforms = {
         "1": "Classic Mac OS",
-        "2": "macOS",
-        "3": "iOS", 
-        "4": "iPadOS",
-        "5": "watchOS",
-        "6": "tvOS",
-        "7": "visionOS",
-        "8": "audioOS"
+        "2": "Rhapsody",
+        "3": "macOS",
+        "4": "Newton OS",
+        "5": "iOS",
+        "6": "iPadOS",
+        "7": "watchOS",
+        "8": "tvOS",
+        "9": "visionOS",
+        "10": "audioOS"
     }
     
     while True:
         try:
             print("\nSelect a platform:")
             print("1. Classic Mac OS")
-            print("2. macOS")
-            print("3. iOS")
-            print("4. iPadOS") 
-            print("5. watchOS")
-            print("6. tvOS")
-            print("7. visionOS")
-            print("8. audioOS")
+            print("2. Rhapsody")
+            print("3. macOS")
+            print("4. Newton OS")
+            print("5. iOS")
+            print("6. iPadOS")
+            print("7. watchOS")
+            print("8. tvOS")
+            print("9. visionOS")
+            print("10. audioOS")
             print("b. Back to main menu")
             
-            platform_choice = input("\nEnter your choice (1-8 or b): ")
+            platform_choice = input("\nEnter your choice (1-10 or b): ")
             
             if platform_choice.lower() == 'b':
                 break

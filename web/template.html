@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Apple OS timeline</title>
-<meta name="claude:search" content="An interactive timeline of Apple operating system releases from System 1.0 in 1984 to version 27 in 2026, covering Classic Mac OS, macOS, iOS, iPadOS, watchOS, tvOS, visionOS and audioOS. Pick a year on the chart to see what each platform shipped, with version numbers and internal codenames, or filter and search the full release list. A deep blue chart with one lane per platform, like a version history or release calendar.">
+<meta name="claude:search" content="An interactive timeline of Apple operating system releases from System 1.0 in 1984 to the expected version 28 releases of 2027, covering Classic Mac OS, Rhapsody, macOS, Newton OS, iOS, iPadOS, watchOS, tvOS, visionOS and audioOS. Pick a year on the chart to see what each platform shipped, with version numbers and internal codenames, or filter and search the full release list. A deep blue chart with one lane per platform, like a version history or release calendar.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;600;700&display=swap">
@@ -48,12 +48,12 @@ button,input{font:inherit;color:inherit}
 <div class="top">
 <div>
 <h1>Apple OS releases</h1>
-<p class="sub">Every major release across Apple's eight operating system families, with version numbers and internal codenames. Tap the chart to open a year.</p>
+<p class="sub">Every major release across Apple's operating system families, with version numbers and internal codenames. Tap the chart to open a year.</p>
 </div>
 <div id="stats"></div>
 </div>
 <svg id="chart" role="img" aria-label="Timeline of Apple operating system releases, one lane per platform"></svg>
-<p class="hint">Each dot is a release. Left and right arrow keys step through the years.</p>
+<p class="hint">Each dot is a release; hollow dots are expected releases. Left and right arrow keys step through the years.</p>
 </div>
 </header>
 
@@ -141,12 +141,13 @@ const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>'
 const label = v => /^\d/.test(v) ? 'Version ' + v : v;
 const SHORT = {'Classic Mac OS': 'Classic'};
 const lastYear = {};
+const isExp = r => /expected/i.test(r.v);
 R.forEach(r => { lastYear[r.p] = Math.max(lastYear[r.p] || 0, r.y); });
 const svg = $('chart');
 let year = MAX, plat = 'All', geo = null;
 try { const s = localStorage.getItem('aos-plat'); if (s === 'All' || P.includes(s)) plat = s; } catch (e) {}
 
-$('stats').innerHTML = [[P.length, 'platforms'], [R.length, 'releases'], [`${MIN}–${MAX}`, 'covered']]
+$('stats').innerHTML = [[P.length, 'platforms'], [R.filter(r => !isExp(r)).length, 'releases'], [`${MIN}–${MAX}`, 'covered']]
   .map(([n, t]) => `<div><b>${esc(n)}</b><span>${t}</span></div>`).join('');
 
 function draw() {
@@ -172,7 +173,7 @@ function draw() {
   R.forEach(r => {
     const i = P.indexOf(r.p), same = R.filter(o => o.p === r.p && o.y === r.y), k = same.indexOf(r);
     const cx = x(r.y) + (k - (same.length - 1) / 2) * 5, on = r.y === year;
-    s += `<circle cx="${cx.toFixed(1)}" cy="${top + lane * i + lane / 2}" r="${on ? 5.5 : 4}" fill="${on ? 'var(--pink)' : 'var(--sky)'}"><title>${esc(`${r.y} · ${r.p} ${r.v} · ${r.c}`)}</title></circle>`;
+    s += `<circle cx="${cx.toFixed(1)}" cy="${top + lane * i + lane / 2}" r="${on ? 5.5 : 4}" ${isExp(r) ? `fill="var(--bg)" stroke="${on ? 'var(--pink)' : 'var(--sky)'}" stroke-width="2"` : `fill="${on ? 'var(--pink)' : 'var(--sky)'}"`}><title>${esc(`${r.y} · ${r.p} ${r.v} · ${r.c}`)}</title></circle>`;
   });
   svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
   svg.setAttribute('height', H);
@@ -187,8 +188,9 @@ function renderYear() {
   $('prev').disabled = year <= MIN;
   $('next').disabled = year >= MAX;
   const got = R.filter(r => r.y === year), n = new Set(got.map(r => r.p)).size;
+  const ex = got.filter(isExp).length, rel = got.length - ex, pl = (k, w) => `${k} ${w}${k > 1 ? 's' : ''}`;
   $('yearSum').textContent = got.length
-    ? `${got.length} release${got.length > 1 ? 's' : ''} on ${n} platform${n > 1 ? 's' : ''}`
+    ? `${[rel && pl(rel, 'release'), ex && pl(ex, 'expected release')].filter(Boolean).join(' and ')} on ${pl(n, 'platform')}`
     : 'No releases this year';
   $('yearCards').innerHTML = D.platforms.map(p => {
     const name = esc(p.name), e = got.filter(r => r.p === p.name);

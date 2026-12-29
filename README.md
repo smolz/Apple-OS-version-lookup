@@ -6,7 +6,7 @@ A comprehensive Python script for looking up Apple operating system versions and
 
 - **Complete Apple OS History**: From System 1.0 (1984) to the latest 2026 releases, plus the expected 2027 (version 28) releases and their reported codenames
 - **Internal Codenames**: Includes Apple's secret development codenames for all platforms
-- **All Apple Platforms**: Classic Mac OS, macOS, iOS, iPadOS, watchOS, tvOS, visionOS, and audioOS
+- **All Apple Platforms**: Classic Mac OS, Rhapsody (Mac OS X Server 1.x), macOS, Newton OS, iOS, iPadOS, watchOS, tvOS, visionOS, and audioOS
 - **Multiple Releases Per Year**: Support for years with multiple OS releases (e.g., Mac OS X Developer Previews)
 - **Platform History Split**: Classic Mac OS (1984-2001) and modern macOS (1999-present) tracked separately
 - **Multiple Search Options**: 
@@ -19,15 +19,23 @@ A comprehensive Python script for looking up Apple operating system versions and
 
 ### Classic Mac OS (1984-2001)
 - **System Software**: System 1.0 through System 7.5
-- **Mac OS 8-9**: Mac OS 8, 8.5, 9, 9.0.4, and 9.2.2 (final release)
-- **Codenames**: Blue, Mozart, Tempo, Sonata, Limelight, and more
+- **Mac OS 8-9**: Mac OS 8, 8.5, 9, 9.0.4, 9.1, and 9.2.2 (final release)
+- **Codenames**: Blue, Mozart, Tempo, Allegro, Sonata, Minuet, Fortissimo, LU1, and more
+
+### Rhapsody / Mac OS X Server 1.x (1997-2000)
+- **Rhapsody Developer Releases 1-2** (1997-1998) and **Mac OS X Server 1.0 and 1.2** (1999-2000), the NeXT-based bridge to Mac OS X
+- **Codenames**: Grail, Titan, Hera, Pele, with build identifiers such as Hera1O9
 
 ### macOS (1999-2027)
 - **Developer Previews**: Mac OS X Dev Preview 1-4 and Public Beta (1999-2000)
 - **Mac OS X 10.0-10.15**: Cheetah through Catalina
 - **macOS 11-15**: Big Sur through Sequoia
-- **macOS 26-27**: Year-based versioning (Tahoe, future releases)
+- **macOS 26-28**: Year-based versioning (Tahoe, Golden Gate, and macOS 28 expected in 2027)
 - **Codenames**: Includes both public names (California locations) and internal codenames (wine names, apple varieties)
+
+### Newton OS (1993-1997)
+- **Newton OS 1.0-2.1**: The MessagePad and eMate 300 operating system, from the original MessagePad to the final 2.1 release
+- **Codenames**: None publicly documented for the OS itself (Newton hardware had codenames, such as Gelato for the MessagePad 120)
 
 ### iOS (2007-2027)
 - **iPhone OS 1-3**: Early iPhone operating systems
